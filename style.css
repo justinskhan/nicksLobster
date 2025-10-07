@@ -1,0 +1,110 @@
+*
+{ 
+    margin: 0; 
+    padding: 0; 
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+section 
+{ 
+    width: 100%;
+    height: 100vh;
+}
+
+section nav
+{ 
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+    position: fixed; 
+    background-color: white;
+    left: 0; 
+    right: 0;
+    z-index: 1000;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+section nav .myLogo img 
+{ 
+    width: 100px; 
+    cursor: pointer;
+    margin: 8px 0;
+}
+
+section nav ul 
+{ 
+    list-style: none;
+}
+
+section nav ul li
+{ 
+    display: inline-block;
+    margin: 0 15px;
+}
+
+section nav ul li a
+{ 
+    color: black; 
+    font-size: 18px; 
+    text-decoration: none; 
+    
+}
+
+section .myMain
+{ 
+    display: relative;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 125px;
+}
+
+section .myMain .heroText h1
+{ 
+    position: absolute;  
+    font-size: 90px;
+    top: 250px;
+    left: 50px;
+    z-index: 10;
+    color: white;
+}
+/*Footer */
+
+/*About Section*/
+.myAbout 
+{ 
+    width: 100%;
+    height: 100vh;
+    padding: 70px 0;
+}
+
+.myAbout .aboutMe
+{ 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-around;
+}
+
+.myAbout .aboutMe .aboutImage img
+{ 
+    width: 800px; 
+    position: relative;
+}
+
+.about-section {
+    margin-top: 120px; /* gives space below the fixed nav */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.about-section img {
+    width: 80%;
+    max-width: 800px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
