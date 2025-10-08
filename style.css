@@ -137,7 +137,7 @@ section .myMain .heroText h1
 }
 
 .about-section {
-    margin-top: 120px; /* gives space below the fixed nav */
+    margin-top: -750px; /* gives space below the fixed nav */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -151,4 +151,28 @@ section .myMain .heroText h1
     margin-top: 20px;
     border-radius: 15px;
     box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/*Menu*/ 
+
+.gridContainer
+{ 
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    gap: 1em;
+    margin-top: -750px;
+}
+
+.gridItem
+{ 
+    padding: 2em;
+    background-color: rgba(77, 77, 151, 0.137);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    border-radius: 8px;
+    font-size: 2rem;
+    justify-items: center;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
 }
